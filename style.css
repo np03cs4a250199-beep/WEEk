@@ -1,172 +1,364 @@
+/* ---------- General ---------- */
+* {
+    box-sizing: border-box;
+}
 
-/* General Styling */
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    background-color: #f4f4f4;
-    color: #333;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    line-height: 1.6;
 }
 
-/* Header */
-header {
-    background-color: #da291c;
+img, video {
+    max-width: 100%;
+    display: block;
+}
+
+img {
+    background-color: #cbd5e1; /* shows if an image is missing */
+}
+
+a {
+    color: #1d4ed8;
+}
+
+h2 {
+    color: #1e3a8a;
+}
+
+/* ---------- Header (Flexbox) ---------- */
+.site-header {
+    background-color: #1e3a8a;
     color: white;
-    padding: 20px;
+    padding: 15px 30px;
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
-.logo {
+.brand {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 12px;
+}
+
+.brand-icon {
+    font-size: 2.2rem;
+}
+
+.brand h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    letter-spacing: 2px;
+}
+
+.tagline {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #bfdbfe;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    margin: 10px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: background-color 0.2s;
 }
 
 nav a:hover {
-    color: yellow;
+    background-color: #3b82f6;
 }
 
-/* Main Content */
-main {
-    width: 90%;
-    margin: auto;
-}
-
-/* Welcome Section */
-.welcome {
-    background-color: #222;
+/* ---------- Hero ---------- */
+.hero {
+    background: linear-gradient(135deg, #1e3a8a, #3b82f6);
     color: white;
     text-align: center;
-    padding: 50px;
-    margin-top: 20px;
+    padding: 60px 20px;
+}
+
+.hero h2 {
+    color: white;
+    font-size: 2.2rem;
+    margin-top: 0;
+}
+
+.hero p {
+    max-width: 600px;
+    margin: 0 auto 25px;
 }
 
 .button {
-    background-color: #da291c;
-    color: white;
-    padding: 10px 20px;
+    display: inline-block;
+    background-color: #f59e0b;
+    color: #1e293b;
+    padding: 12px 28px;
+    border-radius: 6px;
     text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.2s, transform 0.2s;
 }
 
-/* All Sections */
-section {
+.button:hover {
+    background-color: #fbbf24;
+    transform: translateY(-2px);
+}
+
+/* ---------- Page layout (Grid: main 75% + sidebar 25%) ---------- */
+.page-layout {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 25px;
+    width: 92%;
+    max-width: 1200px;
+    margin: 25px auto;
+}
+
+main section,
+.side-box {
     background-color: white;
     padding: 25px;
-    margin: 20px 0;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
 }
 
-h2 {
-    color: #da291c;
+.intro {
+    color: #475569;
 }
 
-/* Tickets */
-.ticket-container {
-    display: flex;
+/* ---------- Courses (Grid with spanning) ---------- */
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 20px;
 }
 
-.ticket-card {
-    background-color: #f4f4f4;
-    padding: 15px;
-    flex: 1;
+.card-featured {
+    grid-column: span 2;
 }
 
-/* Team */
-.team-container {
+.card {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
     display: flex;
-    gap: 15px;
+    flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
 }
 
-.player-card {
-    background-color: #f4f4f4;
-    text-align: center;
-    flex: 1;
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
 }
 
-.player-card img {
+.card img {
     width: 100%;
-    height: 150px;
+    height: 160px;
     object-fit: cover;
 }
 
-/* History */
-.history-image {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
+.card-body {
+    padding: 15px;
 }
 
-/* Media */
+.card-body h3 {
+    margin: 10px 0 5px;
+}
+
+.tag {
+    display: inline-block;
+    background-color: #dbeafe;
+    color: #1e40af;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.meta {
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+/* ---------- Resources ---------- */
+.wide-image {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+figcaption {
+    font-style: italic;
+    color: #64748b;
+    margin-top: 8px;
+}
+
+.resource-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0;
+    list-style: none;
+}
+
+.resource-list li a {
+    display: block;
+    background-color: #eff6ff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.resource-list li a:hover {
+    background-color: #bfdbfe;
+}
+
+/* ---------- Media (Flexbox) ---------- */
 .media-container {
     display: flex;
     gap: 20px;
+    flex-wrap: wrap;
 }
 
 .media-container article {
-    flex: 1;
+    flex: 1 1 280px;
 }
 
-video {
+video, audio {
     width: 100%;
 }
 
-audio {
-    width: 100%;
-}
-
-/* News */
-.news-container {
+/* ---------- Daily Planner (Flexbox) ---------- */
+.tutorial-container {
     display: flex;
-    gap: 20px;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
-.news-card {
-    background-color: #f4f4f4;
-    padding: 15px;
-    flex: 1;
+.tutorial {
+    flex: 1 1 220px;
+    background-color: #f8fafc;
+    border-left: 5px solid #3b82f6;
+    padding: 12px 15px;
+    border-radius: 6px;
+    transition: transform 0.2s;
 }
 
-/* Aside */
-aside {
-    background-color: #222;
-    color: white;
-    padding: 25px;
-    margin: 20px 0;
+.tutorial:hover {
+    transform: translateX(4px);
 }
 
-/* Footer */
+.tutorial h3 {
+    margin: 0 0 5px;
+}
+
+/* ---------- Sidebar ---------- */
+aside h2 {
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+aside ul {
+    padding-left: 20px;
+}
+
+aside li {
+    margin-bottom: 8px;
+}
+
+/* ---------- Footer (Grid) ---------- */
 footer {
-    background-color: #da291c;
+    background-color: #1e3a8a;
     color: white;
-    text-align: center;
-    padding: 20px;
+    padding: 30px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+footer h2,
+footer h3 {
+    color: white;
+    margin-top: 0;
 }
 
 footer a {
-    color: yellow;
+    color: #fde68a;
 }
 
-/* Mobile Responsive */
+.copyright {
+    text-align: center;
+    margin-top: 25px;
+    border-top: 1px solid #3b82f6;
+    padding-top: 15px;
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1024px) {
+    .page-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card-featured {
+        grid-column: span 2;
+    }
+}
+
+/* ---------- Mobile ---------- */
 @media (max-width: 768px) {
-    header {
+    .site-header {
         flex-direction: column;
+        text-align: center;
     }
 
     nav {
-        margin-top: 15px;
+        justify-content: center;
     }
 
-    .ticket-container,
-    .team-container,
+    .hero h2 {
+        font-size: 1.6rem;
+    }
+
+    .course-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-featured {
+        grid-column: span 1;
+    }
+
     .media-container,
-    .news-container {
+    .tutorial-container {
         flex-direction: column;
+    }
+
+    main section,
+    .side-box {
+        padding: 18px;
     }
 }

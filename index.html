@@ -4,230 +4,240 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Manchester United - The Theatre of Dreams</title>
+    <title>ALL DAY STUDY - Student Learning Resource Platform</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- Header -->
-    <header>
-        <div class="logo">
-            <div class="football">⚽</div>
-            <h1>Manchester United</h1>
+    <header class="site-header">
+        <div class="brand">
+            <span class="brand-icon" aria-hidden="true"></span>
+            <div>
+                <h1>ALL DAY STUDY</h1>
+                <p class="tagline">Learn from sunrise to sunset</p>
+            </div>
         </div>
 
         <nav>
-            <a href="#tickets">Tickets</a>
-            <a href="#team">Our Team</a>
-            <a href="#history">Club History</a>
-            <a href="#news">Latest News</a>
+            <a href="#home">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#planner">Daily Planner</a>
+            <a href="#resources">Resources</a>
+            <a href="#media">Media</a>
             <a href="#contact">Contact</a>
         </nav>
     </header>
 
-    <!-- Main Content -->
-    <main>
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <h2>Study any time of the day</h2>
+        <p>
+            ALL DAY STUDY gives students courses, study materials, video lessons
+            and audio tips, so you can learn in the morning, afternoon, evening
+            or late at night.
+        </p>
+        <a href="#planner" class="button">Plan Your Day</a>
+    </section>
 
-        <!-- Welcome Section -->
-        <section class="welcome">
-            <h2>Welcome to the Theatre of Dreams</h2>
-            <p>
-                Welcome to the home of Manchester United.
-                Discover our legendary history, amazing players,
-                unforgettable moments and latest club updates.
-            </p>
-            <a href="#team" class="button">Explore Our Team</a>
-        </section>
+    <!-- Main layout: content + sidebar -->
+    <div class="page-layout">
 
-        <!-- Tickets Section -->
-        <section id="tickets">
-            <h2>Match Tickets</h2>
-            <p class="intro">
-                Be part of the action and support the Red Devils
-                at Old Trafford.
-            </p>
+        <main>
 
-            <div class="ticket-container">
+            <!-- Courses -->
+            <section id="courses">
+                <h2>Featured Courses</h2>
+                <p class="intro">Pick a course and study it at the time of day that suits you best.</p>
 
-                <article class="ticket-card">
-                    <h3>Home Matches</h3>
-                    <p>Watch Manchester United play at the Theatre of Dreams.</p>
-                    <p><strong>Location:</strong> Old Trafford</p>
-                    <a href="https://www.manutd.com/" target="_blank">Visit Official Website</a>
-                </article>
+                <div class="course-grid">
 
-                <article class="ticket-card">
-                    <h3>Away Matches</h3>
-                    <p>Follow the team and support United wherever they play.</p>
-                    <p><strong>Experience:</strong> Away Support</p>
-                    <a href="https://www.manutd.com/" target="_blank">More Information</a>
-                </article>
+                    <article class="card card-featured">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=900"
+                             alt="Laptop showing website code">
+                        <div class="card-body">
+                            <span class="tag">Beginner</span>
+                            <h3>Web Development Basics</h3>
+                            <p>Learn HTML, CSS and how a web page is built, one step at a time. Our most popular course for new students.</p>
+                            <p class="meta">Duration: 6 weeks | Best studied: Morning</p>
+                        </div>
+                    </article>
 
-                <article class="ticket-card">
-                    <h3>Stadium Tour</h3>
-                    <p>Explore the history and famous areas of Old Trafford.</p>
-                    <p><strong>Experience:</strong> Stadium Tour</p>
-                    <a href="https://www.manutd.com/" target="_blank">Explore Tours</a>
-                </article>
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=600"
+                             alt="Programming code on a computer screen">
+                        <div class="card-body">
+                            <span class="tag">Beginner</span>
+                            <h3>Python for Beginners</h3>
+                            <p>Variables, loops and functions explained with simple examples.</p>
+                            <p class="meta">Duration: 5 weeks | Best studied: Afternoon</p>
+                        </div>
+                    </article>
 
-            </div>
-        </section>
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600"
+                             alt="Rows of servers in a data centre">
+                        <div class="card-body">
+                            <span class="tag">Intermediate</span>
+                            <h3>Database Fundamentals</h3>
+                            <p>Design tables, write queries and understand relationships.</p>
+                            <p class="meta">Duration: 4 weeks | Best studied: Evening</p>
+                        </div>
+                    </article>
 
-        <!-- Team Section -->
-        <section id="team">
-            <h2>Meet Our Team</h2>
-            <p class="intro">
-                Discover some of the players who represent Manchester United.
-            </p>
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600"
+                             alt="Code on a monitor in a dark room">
+                        <div class="card-body">
+                            <span class="tag">Intermediate</span>
+                            <h3>JavaScript Essentials</h3>
+                            <p>Add interactivity to your pages with events and the DOM.</p>
+                            <p class="meta">Duration: 6 weeks | Best studied: Afternoon</p>
+                        </div>
+                    </article>
 
-            <div class="team-container">
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600"
+                             alt="Source code displayed on a dark background">
+                        <div class="card-body">
+                            <span class="tag">Advanced</span>
+                            <h3>Server-Side PHP</h3>
+                            <p>Arrays, functions and building dynamic pages with PHP.</p>
+                            <p class="meta">Duration: 8 weeks | Best studied: Night</p>
+                        </div>
+                    </article>
 
-                <article class="player-card">
-                    <img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600"
-                         alt="Football stadium">
-                    <h3>Goalkeepers</h3>
-                    <p>The last line of defence, protecting the goal.</p>
-                </article>
+                </div>
+            </section>
 
-                <article class="player-card">
-                    <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600"
-                         alt="Football players playing on a pitch">
-                    <h3>Defenders</h3>
-                    <p>Strong defenders who protect the team.</p>
-                </article>
+            <!-- Daily Planner -->
+            <section id="planner">
+                <h2>Your Daily Study Planner</h2>
+                <p class="intro">A simple plan to make the most of every part of your day.</p>
 
-                <article class="player-card">
-                    <img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=600"
-                         alt="Football match in progress">
-                    <h3>Midfielders</h3>
-                    <p>Creative players who control the game.</p>
-                </article>
+                <div class="tutorial-container">
+                    <article class="tutorial">
+                        <h3>Morning (6 AM - 10 AM)</h3>
+                        <p>Learn new concepts while your mind is fresh. Best for theory and reading.</p>
+                    </article>
+                    <article class="tutorial">
+                        <h3>Afternoon (12 PM - 4 PM)</h3>
+                        <p>Practise what you learned with coding exercises and tutorials.</p>
+                    </article>
+                    <article class="tutorial">
+                        <h3>Evening (5 PM - 8 PM)</h3>
+                        <p>Work on projects and join the group study session.</p>
+                    </article>
+                    <article class="tutorial">
+                        <h3>Night (8 PM - 10 PM)</h3>
+                        <p>Revise your notes, watch a short lesson and plan tomorrow.</p>
+                    </article>
+                </div>
+            </section>
 
-                <article class="player-card">
-                    <img src="https://images.unsplash.com/photo-1508098682722-e99c643e7f0b?w=600"
-                         alt="Football player running with the ball">
-                    <h3>Forwards</h3>
-                    <p>Attacking players who create and score goals.</p>
-                </article>
+            <!-- Resources -->
+            <section id="resources">
+                <h2>Learning Resources</h2>
 
-            </div>
-        </section>
+                <figure>
+                    <img class="wide-image"
+                         src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=1200"
+                         alt="Open books and notes on a study desk">
+                    <figcaption>A steady routine and the right resources make studying easier at any hour.</figcaption>
+                </figure>
 
-        <!-- History Section -->
-        <section id="history">
-            <h2>Our Club History</h2>
+                <h3>Study Materials</h3>
+                <ul class="resource-list">
+                    <li><a href="https://www.w3schools.com/html/" target="_blank">HTML Reference</a></li>
+                    <li><a href="https://www.w3schools.com/css/" target="_blank">CSS Layout Guide</a></li>
+                    <li><a href="https://flexboxfroggy.com/" target="_blank">Flexbox Froggy (practice)</a></li>
+                    <li><a href="https://cssgridgarden.com/" target="_blank">CSS Grid Garden (practice)</a></li>
+                    <li><a href="https://www.php.net/manual/en/" target="_blank">PHP Manual</a></li>
+                </ul>
+            </section>
 
-            <figure>
-                <img class="history-image"
-                     src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1000"
-                     alt="Football stadium with a large crowd">
+            <!-- Media -->
+            <section id="media">
+                <h2>Video and Audio Lessons</h2>
 
-                <figcaption>
-                    Old Trafford - The Theatre of Dreams.
-                </figcaption>
-            </figure>
+                <div class="media-container">
+                    <article>
+                        <h3>Short Video Lesson</h3>
+                        <p>Watch a short sample video clip.</p>
+                        <video controls>
+                            <source src="intro-lesson.mp4" type="video/mp4">
+                            Your browser does not support the video element.
+                        </video>
+                    </article>
 
-            <p>
-                Manchester United is one of the most famous football clubs
-                in the world. The club was founded in 1878 as Newton Heath
-                and became Manchester United in 1902.
-            </p>
+                    <article>
+                        <h3>Audio Lesson Sample</h3>
+                        <p>Listen to a short sample audio clip.</p>
+                        <audio controls>
+                            <source src="welcome.mp3" type="audio/mpeg">
+                            Your browser does not support the audio element.
+                        </audio>
+                    </article>
+                </div>
+            </section>
 
-            <p>
-                The club has won many major trophies and created
-                unforgettable memories for football fans around the world.
-                Its home stadium is Old Trafford in Manchester, England.
-            </p>
-        </section>
+        </main>
 
-        <!-- Media Section -->
-        <section id="media">
-            <h2>Manchester United Media</h2>
-
-            <div class="media-container">
-
-                <article>
-                    <h3>Football Video</h3>
-                    <p>Watch a football video using the video player below.</p>
-
-                    <video controls width="100%">
-                        <source src="media/man-utd-highlights.mp4" type="video/mp4">
-                        Your browser does not support the video element.
-                    </video>
-                </article>
-
-                <article>
-                    <h3>Audio</h3>
-                    <p>Listen to your Manchester United fan audio.</p>
-
-                    <audio controls>
-                        <source src="media/man-utd-audio.mp3" type="audio/mpeg">
-                        Your browser does not support the audio element.
-                    </audio>
-                </article>
-
-            </div>
-        </section>
-
-        <!-- News Section -->
-        <section id="news">
-            <h2>Latest Club Updates</h2>
-
-            <div class="news-container">
-
-                <article class="news-card">
-                    <h3>Match Updates</h3>
-                    <p>
-                        Stay updated with Manchester United match results,
-                        fixtures and performances.
-                    </p>
-                </article>
-
-                <article class="news-card">
-                    <h3>Transfer News</h3>
-                    <p>
-                        Follow the latest transfer rumours and official
-                        player announcements.
-                    </p>
-                </article>
-
-                <article class="news-card">
-                    <h3>Club Events</h3>
-                    <p>
-                        Discover club events, fan activities and
-                        special announcements.
-                    </p>
-                </article>
-
-            </div>
-        </section>
-
-        <!-- Aside Section -->
+        <!-- Sidebar -->
         <aside>
-            <h2>Did You Know?</h2>
-            <ul>
-                <li>Manchester United was founded in 1878.</li>
-                <li>The club was originally called Newton Heath.</li>
-                <li>Old Trafford is known as the Theatre of Dreams.</li>
-                <li>The club's nickname is the Red Devils.</li>
-            </ul>
+            <section class="side-box">
+                <h2>Today's Focus</h2>
+                <ul>
+                    <li><strong>Morning:</strong> Read one new topic.</li>
+                    <li><strong>Afternoon:</strong> Finish one exercise.</li>
+                    <li><strong>Evening:</strong> Work on your project.</li>
+                    <li><strong>Night:</strong> Revise for 20 minutes.</li>
+                </ul>
+            </section>
+
+            <section class="side-box">
+                <h2>Announcements</h2>
+                <ul>
+                    <li><strong>New:</strong> Server-Side PHP course is open.</li>
+                    <li><strong>Reminder:</strong> Weekly workshops are due on Sunday.</li>
+                    <li><strong>Event:</strong> Group study every Friday evening.</li>
+                </ul>
+            </section>
+
+            <section class="side-box">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="#courses">All Courses</a></li>
+                    <li><a href="#planner">Daily Planner</a></li>
+                    <li><a href="#resources">Study Materials</a></li>
+                    <li><a href="#media">Video and Audio</a></li>
+                </ul>
+            </section>
         </aside>
 
-    </main>
+    </div>
 
     <!-- Footer -->
     <footer id="contact">
-        <h2>Manchester United</h2>
-        <p>Once a Red, Always a Red!</p>
-        <p>Website created for Full Stack Web Development - Week 1.</p>
-        <p>
-            Official Website:
-            <a href="https://www.manutd.com/" target="_blank">
-                www.manutd.com
-            </a>
-        </p>
-        <p>&copy; 2026 Manchester United Fan Website</p>
+        <div class="footer-grid">
+            <div>
+                <h2>ALL DAY STUDY</h2>
+                <p>A student learning resource platform for every hour of the day.</p>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <p><a href="#courses">Courses</a></p>
+                <p><a href="#planner">Daily Planner</a></p>
+                <p><a href="#resources">Resources</a></p>
+            </div>
+            <div>
+                <h3>Contact</h3>
+                <p>Email: hello@alldaystudy.example</p>
+                <p>Kathmandu, Nepal</p>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 ALL DAY STUDY. Created for Full Stack Web Development - Week 1.</p>
     </footer>
 
 </body>
