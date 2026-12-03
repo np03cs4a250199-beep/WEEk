@@ -1,0 +1,235 @@
+/* ===== Basic ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #222;
+  line-height: 1.6;
+}
+
+img, video {
+  max-width: 100%;
+  display: block;
+}
+
+/* ===== Header and navigation (Flexbox) ===== */
+.site-header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  background: #1f4e8c;
+  color: white;
+  padding: 1rem 2rem;
+}
+
+.brand h1 {
+  margin: 0;
+}
+
+.brand p {
+  margin: 0;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: #f5a623;
+}
+
+/* ===== Page layout: main 75% + sidebar 25% (Grid) ===== */
+.page {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+main section,
+aside section {
+  background: white;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+  border-radius: 8px;
+}
+
+h2 {
+  color: #1f4e8c;
+  margin-top: 0;
+}
+
+/* ===== Hero ===== */
+.hero {
+  text-align: center;
+}
+
+.button {
+  display: inline-block;
+  background: #1f4e8c;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #f5a623;
+  color: black;
+}
+
+/* ===== Course cards: 3 columns (Grid) ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+/* first card is wider */
+.cards .card:first-child {
+  grid-column: span 2;
+}
+
+.card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background: white;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1rem;
+}
+
+.badge {
+  background: #f5a623;
+  padding: 0.1rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: #555;
+}
+
+/* planner uses 2 equal cards per row */
+.planner {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.planner .card:first-child {
+  grid-column: auto;
+}
+
+.total {
+  background: #eef4ff;
+  padding: 0.6rem;
+  border-left: 4px solid #1f4e8c;
+}
+
+/* ===== Figure and media ===== */
+figcaption {
+  font-style: italic;
+  color: #555;
+}
+
+.media-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.media-row article {
+  flex: 1 1 280px;
+}
+
+video, audio {
+  width: 100%;
+}
+
+/* ===== Footer (Grid) ===== */
+.site-footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  background: #16345f;
+  color: white;
+  padding: 2rem;
+}
+
+.site-footer a {
+  color: #ffd98a;
+}
+
+.copyright {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+/* ===== Tablet ===== */
+@media (max-width: 900px) {
+  .page {
+    grid-template-columns: 1fr;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .site-footer {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ===== Mobile ===== */
+@media (max-width: 600px) {
+  .site-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+
+  .cards,
+  .planner,
+  .site-footer {
+    grid-template-columns: 1fr;
+  }
+
+  .cards .card:first-child {
+    grid-column: auto;
+  }
+}
