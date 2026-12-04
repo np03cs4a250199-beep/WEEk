@@ -1,4 +1,4 @@
-/* ===== Basic ===== */
+
 * {
   box-sizing: border-box;
 }
@@ -16,7 +16,7 @@ img, video {
   display: block;
 }
 
-/* ===== Header and navigation (Flexbox) ===== */
+
 .site-header {
   display: flex;
   flex-direction: row;
@@ -55,7 +55,6 @@ img, video {
   color: #f5a623;
 }
 
-/* ===== Page layout: main 75% + sidebar 25% (Grid) ===== */
 .page {
   display: grid;
   grid-template-columns: 3fr 1fr;
@@ -97,14 +96,14 @@ h2 {
   color: black;
 }
 
-/* ===== Course cards: 3 columns (Grid) ===== */
+
 .cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1rem;
 }
 
-/* first card is wider */
+
 .cards .card:first-child {
   grid-column: span 2;
 }
@@ -142,7 +141,7 @@ h2 {
   color: #555;
 }
 
-/* planner uses 2 equal cards per row */
+
 .planner {
   grid-template-columns: repeat(2, 1fr);
 }
@@ -157,7 +156,7 @@ h2 {
   border-left: 4px solid #1f4e8c;
 }
 
-/* ===== Figure and media ===== */
+
 figcaption {
   font-style: italic;
   color: #555;
@@ -177,7 +176,7 @@ video, audio {
   width: 100%;
 }
 
-/* ===== Footer (Grid) ===== */
+
 .site-footer {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -196,7 +195,7 @@ video, audio {
   text-align: center;
 }
 
-/* ===== Tablet ===== */
+
 @media (max-width: 900px) {
   .page {
     grid-template-columns: 1fr;
@@ -211,7 +210,7 @@ video, audio {
   }
 }
 
-/* ===== Mobile ===== */
+
 @media (max-width: 600px) {
   .site-header {
     flex-direction: column;

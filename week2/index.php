@@ -2,8 +2,7 @@
 require_once 'functions.php';
 
 
-// One course = one associative array. All courses use the same keys.
-// "category" is itself an array holding Level, Length (weeks) and BestTime.
+
 $featuredCourses = [
   [
     "title" => "Web Development Basics",
@@ -42,7 +41,7 @@ $featuredCourses = [
   ]
 ];
 
-// Results from the reusable functions
+
 $beginnerCourses = getCoursesByLevel($featuredCourses, "Beginner");
 $courseSummaries = getCourseSummaries($featuredCourses);
 $totalWeeks      = getTotalWeeks($featuredCourses);
@@ -84,7 +83,7 @@ $totalWeeks      = getTotalWeeks($featuredCourses);
     <a class="button" href="#planner">Plan Your Day</a>
   </section>
 
-  <!-- Featured courses: printed from the array with foreach -->
+ 
   <section id="courses">
     <h2>Featured Courses</h2>
     <p>Pick a course and study it at the time of day that suits you best.</p>
@@ -103,7 +102,7 @@ $totalWeeks      = getTotalWeeks($featuredCourses);
     </div>
   </section>
 
-  <!-- array_filter via getCoursesByLevel() -->
+
   <section id="beginner">
     <h2>Beginner Courses</h2>
     <div class="cards">
@@ -121,7 +120,7 @@ $totalWeeks      = getTotalWeeks($featuredCourses);
     </div>
   </section>
 
-  <!-- array_map + array_reduce -->
+
   <section id="glance">
     <h2>Course at a glance</h2>
     <ul>
