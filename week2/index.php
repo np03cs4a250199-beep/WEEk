@@ -103,7 +103,7 @@ $totalWeeks      = getTotalWeeks($featuredCourses);
     </div>
   </section>
 
-  <!-- array_filter via getCoursesByLevel() -->
+
   <section id="beginner">
     <h2>Beginner Courses</h2>
     <div class="cards">
@@ -195,15 +195,7 @@ $totalWeeks      = getTotalWeeks($featuredCourses);
       <li><strong>Event:</strong> Group study every Friday evening.</li>
     </ul>
   </section>
-  <section>
-    <h2>Quick Links</h2>
-    <ul>
-      <li><a href="#courses">All Courses</a></li>
-      <li><a href="#planner">Daily Planner</a></li>
-      <li><a href="#resources">Study Materials</a></li>
-      <li><a href="#media">Video and Audio</a></li>
-    </ul>
-  </section>
+  
 </aside>
 </div>
 
